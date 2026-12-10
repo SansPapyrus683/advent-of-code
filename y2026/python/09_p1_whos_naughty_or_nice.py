@@ -1,3 +1,7 @@
+"""
+yeah, i genuinely can't think of a nice way to implement this
+this is as best i can do
+"""
 import sys
 from enum import Enum
 
