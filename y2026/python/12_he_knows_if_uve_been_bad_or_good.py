@@ -102,7 +102,7 @@ def exits(room: int, level: int, side: Side) -> dict[Side, int]:
     ret = {}
     for s in Side:
         r, c = s.coords(row_num, col_num)
-        if dist.get((r, c, s), float("inf")) != float("inf"):
+        if (r, c, s) in dist:
             ret[s] = dist[(r, c, s)]
     return ret
 
